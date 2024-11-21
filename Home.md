@@ -64,6 +64,8 @@
 
   <dt>Sequencer</dt>
   <dd></dd>
+  <dt>Sequencer</dt>
+  <dd></dd>
 
   <dt>Sustain</dt>
   <dd></dd>
