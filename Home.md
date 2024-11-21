@@ -44,7 +44,13 @@
   <dt>Filter</dt>
   <dd></dd>
 
+  <dt>Gate</dt>
+  <dd></dd>
+
   <dt>Groove</dt>
+  <dd></dd>
+
+  <dt>Harmony</dt>
   <dd></dd>
 
   <dt>Headroom</dt>
@@ -57,6 +63,9 @@
   <dd></dd>
 
   <dt>Limiter</dt>
+  <dd></dd>
+
+  <dt>Melody</dt>
   <dd></dd>
 
   <dt>Modulation</dt>
@@ -77,10 +86,16 @@
   <dt>Sample chopping/slicing</dt>
   <dd></dd>
 
+  <dt>Saw</dt>
+  <dd></dd>
+
   <dt>Sequencer</dt>
   <dd></dd>
 
   <dt>Sidechaining</dt>
+  <dd></dd>
+
+  <dt>Sine</dt>
   <dd></dd>
 
   <dt>Sustain</dt>
@@ -90,6 +105,9 @@
   <dd></dd>
 
   <dt>Tap tempo</dt>
+  <dd></dd>
+
+  <dt>Trigger</dt>
   <dd></dd>
 
   <dt>Velocity</dt>
