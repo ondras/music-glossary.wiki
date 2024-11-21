@@ -2,6 +2,9 @@
   <dt>ADSR</dt>
   <dd></dd>
 
+  <dt>Aftertouch</dt>
+  <dd></dd>
+
   <dt>Arp(eggiator)</dt>
   <dd></dd>
 
@@ -32,6 +35,9 @@
   <dt>Drone</dt>
   <dd></dd>
 
+  <dt>Dry/Wet</dt>
+  <dd></dd>
+
   <dt>EDM</dt>
   <dd></dd>
 
@@ -41,10 +47,19 @@
   <dt>Groove</dt>
   <dd></dd>
 
+  <dt>Headroom</dt>
+  <dd></dd>
+
   <dt>Key</dt>
   <dd></dd>
 
   <dt>LFO</dt>
+  <dd></dd>
+
+  <dt>Limiter</dt>
+  <dd></dd>
+
+  <dt>Modulation</dt>
   <dd></dd>
 
   <dt>Quantization</dt>
@@ -72,6 +87,9 @@
   <dd></dd>
 
   <dt>Synth</dt>
+  <dd></dd>
+
+  <dt>Tap tempo</dt>
   <dd></dd>
 
   <dt>Velocity</dt>
