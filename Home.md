@@ -1,0 +1,52 @@
+<dl>
+  <dt>ADSR</dt>
+  <dd></dd>
+  <dt>BPM</dt>
+  <dd></dd>
+
+  <dt>Synth</dt>
+  <dd></dd>
+
+  <dt>Sample</dt>
+  <dd></dd>
+
+  <dt>Reverb</dt>
+  <dd></dd>
+
+  <dt>Delay</dt>
+  <dd></dd>
+
+  <dt>LFO</dt>
+  <dd></dd>
+
+  <dt>Filter</dt>
+  <dd></dd>
+
+  <dt>Comp(ressor)</dt>
+  <dd></dd>
+
+  <dt>Choke</dt>
+  <dd></dd>
+
+  <dt>Drone</dt>
+  <dd></dd>
+
+  <dt>Key</dt>
+  <dd></dd>
+
+  <dt>Bar</dt>
+  <dd></dd>
+
+
+  <dt>Attack</dt>
+  <dd></dd>
+
+  <dt>Decay</dt>
+  <dd></dd>
+
+  <dt>Release</dt>
+  <dd></dd>
+
+  <dt>Sustain</dt>
+  <dd></dd>
+</dl>
