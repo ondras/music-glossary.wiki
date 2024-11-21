@@ -2,7 +2,13 @@
   <dt>ADSR</dt>
   <dd></dd>
 
+  <dt>Arp(eggiator)</dt>
+  <dd></dd>
+
   <dt>Attack</dt>
+  <dd></dd>
+
+  <dt>Automation</dt>
   <dd></dd>
 
   <dt>Bar</dt>
@@ -32,10 +38,16 @@
   <dt>Filter</dt>
   <dd></dd>
 
+  <dt>Groove</dt>
+  <dd></dd>
+
   <dt>Key</dt>
   <dd></dd>
 
   <dt>LFO</dt>
+  <dd></dd>
+
+  <dt>Quantization</dt>
   <dd></dd>
 
   <dt>Release</dt>
@@ -47,9 +59,20 @@
   <dt>Sample</dt>
   <dd></dd>
 
+  <dt>Sample chopping/slicing</dt>
+  <dd></dd>
+
+  <dt>Sequencer</dt>
+  <dd></dd>
+
   <dt>Sustain</dt>
   <dd></dd>
 
   <dt>Synth</dt>
   <dd></dd>
+
+  <dt>Velocity</dt>
+  <dd></dd>
+
+
 </dl>
