@@ -77,7 +77,7 @@
   <dd></dd>
 
   <dt>Limiter</dt>
-  <dd></dd>
+  <dd>Zvuková komponenta, která omezuje sílu signálu tak, aby nepřekročila zadaný práh. Jedná se o speciální případ Compressoru s kompresním poměrem <em>jedna ku nekonečnu</em>.</dd> 
 
   <dt>Melody</dt>
   <dd></dd>
