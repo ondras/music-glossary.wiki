@@ -32,7 +32,7 @@
   <dd></dd>
 
   <dt>Comp(ressor)</dt>
-  <dd></dd>
+  <dd>Zvuková komponenta, která snižuje hlasitost signálu, pokud překročí danou mez. Kompresor je řízen <em>kompresním poměrem</em>, který říká, kolikanásobně bude zeslaben zvuk převyšující prahovou hodnotu. Extrémní případ kompresoru je Limiter.</dd>
 
   <dt>Decay</dt>
   <dd>Čas, během kterého klesne zvuk z plné síly (Attack) do dlouhodobé úrovně (Sustain-level). Je smysluplný jen pro zvuky, které mají Sustain-level nižší, než plnou hlasitost.</dd>
