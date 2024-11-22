@@ -1,6 +1,14 @@
 <dl>
   <dt>ADSR</dt>
-  <dd></dd>
+  <dd>Koncept tzv. obálky přehrávaného zvuku, která jeho životní cyklus dělí na čtyři fáze:
+    <ol>
+      <li>Attack: čas od aktivace zvuku (stisku klávesy) do docílení plné hlasitosti</li>
+      <li>Decay: čas od docílení plné hlasitosti do snížení na Sustain-level</li>
+      <li>Sustain: období držení klávesy, během kterého je zvuk přehráván na Sustain-level</li>
+      <li>Release: čas od deaktivace zvuku (uvolnění klávesy) do nulové hlasitosti</li>
+    </ol>
+    Konfigurace ADSR obálky je nedílnou součástí téměř všech elektronických nástrojů.
+  </dd>
 
   <dt>Aftertouch</dt>
   <dd></dd>
@@ -9,7 +17,7 @@
   <dd></dd>
 
   <dt>Attack</dt>
-  <dd></dd>
+  <dd>Čas od aktivace zvuku k dosažení jeho plné hlasitosti. Typicky se udává v milisekundách. Nulový Attack zpravidla není žádoucí, neboť rázový skok nula→plno vytváří nepříjemné lupnutí.</dd>
 
   <dt>Automation</dt>
   <dd></dd>
@@ -27,7 +35,7 @@
   <dd></dd>
 
   <dt>Decay</dt>
-  <dd></dd>
+  <dd>Čas, během kterého klesne zvuk z plné síly (Attack) do dlouhodobé úrovně (Sustain-level). Je smysluplný jen pro zvuky, které mají Sustain-level nižší, než plnou hlasitost.</dd>
 
   <dt>Delay</dt>
   <dd></dd>
@@ -39,13 +47,19 @@
   <dd></dd>
 
   <dt>EDM</dt>
-  <dd></dd>
+  <dd>Electronic Dance Music &ndash; instrumentální hudba, charakteristická elektronickou produkcí, důrazem na rytmus, minimálním množství harmonie (akordů) a častým opakováním posloupností jednoho či více taktů.</dd>
 
   <dt>Filter</dt>
-  <dd></dd>
+  <dd>Zvuková komponenta, která má za úkol odstranit některé frekvence. Nejčastější varianty:
+    <ul>
+      <li>Low-pass Filter: ořízne frekvence vyšší, než je zadaný práh</li>
+      <li>High-pass Filter: ořízne frekvence nižší, než je zadaný práh</li>
+      <li>Band-pass Filter: zachová pouze frekvence poblíž zadané centrální hodnoty</li>
+    </ul>
+  </dd>
 
   <dt>Gate</dt>
-  <dd></dd>
+  <dd>Mechanismus aktivace zvuku, kdy je tento přehráván jen v době trvání nějakého aktivačního mechanismu (např. držené klávesy). Opakem je Trigger.</dd>
 
   <dt>Groove</dt>
   <dd></dd>
@@ -75,7 +89,7 @@
   <dd></dd>
 
   <dt>Release</dt>
-  <dd></dd>
+  <dd>Dozvuk, tj. čas, během kterého dojde ke ztišení zvuku po jeho deaktivaci. Nulový Release zpravidla není žádoucí, neboť rázový skok plno→nula vytváří nepříjemné lupnutí.</dd>
 
   <dt>Reverb</dt>
   <dd></dd>
@@ -99,7 +113,7 @@
   <dd></dd>
 
   <dt>Sustain</dt>
-  <dd></dd>
+  <dd>Hlasitost, na kterou zvuk necháme poklesnou po dosažení maxima, tj. v čase Attack+Decay. Pokud je Sustain roven maximální hlasitosti, pak výslednou obálku tvoří jen Attack-Release.</dd>
 
   <dt>Synth</dt>
   <dd></dd>
@@ -108,10 +122,9 @@
   <dd></dd>
 
   <dt>Trigger</dt>
-  <dd></dd>
+  <dd>Mechanismus aktivace zvuku, kdy je tento přehráván na základě jednorázového vstupního impulsu (např. stisk tlačítka). Opakem je Gate.</dd>
 
   <dt>Velocity</dt>
-  <dd></dd>
-
+  <dd>Síla úderu/úhozu. Ve většině případů odpovídá hlasitosti generovaného zvuku, ale může sloužit jako zdroj modulace pro jiné atributy (filtr, LFO a další).</dd>
 
 </dl>
