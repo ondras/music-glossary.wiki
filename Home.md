@@ -32,7 +32,9 @@
   <dd></dd>
 
   <dt>Comp(ressor)</dt>
-  <dd>Zvuková komponenta, která snižuje hlasitost signálu, pokud překročí danou mez. Kompresor je řízen <em>kompresním poměrem</em>, který říká, kolikanásobně bude zeslaben zvuk převyšující prahovou hodnotu. Extrémní případ kompresoru je Limiter.</dd>
+  <dd>Zvuková komponenta, která snižuje hlasitost signálu, pokud překročí danou mez. Kompresor je řízen <em>kompresním poměrem</em>, který říká, kolikanásobně bude zeslaben zvuk převyšující prahovou hodnotu. Extrémní případ kompresoru je Limiter.
+  Použití kompresoru vyrovnává úroveň hlasitosti a zvětšuje Headroom, tj. dovoluje následně výraznější zesílení celého zvuku.
+</dd>
 
   <dt>Decay</dt>
   <dd>Čas, během kterého klesne zvuk z plné síly (Attack) do dlouhodobé úrovně (Sustain-level). Je smysluplný jen pro zvuky, které mají Sustain-level nižší, než plnou hlasitost.</dd>
@@ -90,6 +92,9 @@
 
   <dt>Release</dt>
   <dd>Dozvuk, tj. čas, během kterého dojde ke ztišení zvuku po jeho deaktivaci. Nulový Release zpravidla není žádoucí, neboť rázový skok plno→nula vytváří nepříjemné lupnutí.</dd>
+
+  <dt>Resonance</dt>
+  <dd></dd>
 
   <dt>Reverb</dt>
   <dd></dd>
