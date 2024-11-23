@@ -43,7 +43,7 @@
   <dd></dd>
 
   <dt>Drone</dt>
-  <dd></dd>
+  <dd>Dlouho držený zvuk či souzvuk určený k obohacení výsledné skladby. Může nepřerušeně přetrvávat i několik taktů. Typický bývá tišší, než hlavní melodie.</dd>
 
   <dt>Dry/Wet</dt>
   <dd>Zvukové efekty (filtry, modulátory, kompresory, ...) na výstupu mixují původní zvuk (nazývaný <em>dry</em>) se zvukem upraveným (nazývaným <em>web</em>). Poměr těchto dvou komponent (v procentech) se označuje jako dry/wet. 100% znamená jen zvuk upravený, 0% znamená zvuk původní (tedy efekt je fakticky deaktivován).</dd>
@@ -67,16 +67,16 @@
   <dd></dd>
 
   <dt>Harmony</dt>
-  <dd></dd>
+  <dd>Skladba zvuků za účelem tvorby akordů, skladba akordů za účelem tvorby libozvučné posloupnosti. V elektronické hudbě se harmonií myslí především doprovod, tj. vícezvuk tvořící pozadí k hlavní melodické lince.</dd>
 
   <dt>Headroom</dt>
-  <dd></dd>
+  <dd>Rozpětí hlasitosti mezi nejsilnějším hudebním signálem a stropem přenosového média. Pokud má zvuk malý Headroom, při jeho zesílení dojde k (zpravidla nechtěnému) ořezu (clipping).</dd>
 
   <dt>Key</dt>
-  <dd></dd>
+  <dd>Tónina.</dd>
 
   <dt>LFO</dt>
-  <dd></dd>
+  <dd>Low Frequency Oscillator &ndash; nízkofrekvenční oscilátor (jednotky až desítky hertzů). Používá se jako zdroj periodické modulace (hlasitosti, frekvence, filtru, kompresního poměru, ...).</dd>
 
   <dt>Limiter</dt>
   <dd>Zvuková komponenta, která omezuje sílu signálu tak, aby nepřekročila zadaný práh. Jedná se o speciální případ Compressoru s kompresním poměrem <em>jedna ku nekonečnu</em>.</dd> 
