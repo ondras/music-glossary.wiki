@@ -26,7 +26,7 @@
   <dd>Takt. Zpravidla se uvažuje čtyřčtvrťový, tj. za minutu jich je BPM/4.</dd>
 
   <dt>BPM</dt>
-  <dd>Beats Per Minute, tj. počet dob za minutu. Většinou se pohybuje v rozpětí od 60 do 180.</dd>
+  <dd>Beats Per Minute, tj. počet dob za minutu. Většinou se pohybuje v rozpětí od 60 do 180. Píseň s rychlostí 120 BPM má půl vteřiny mezi dvěma dobami.</dd>
 
   <dt>Choke</dt>
   <dd>Ztišení ostatních zvuků v okamžiku aktivace jiného. Nejčastěji se objevuje u bicích.</dd>
