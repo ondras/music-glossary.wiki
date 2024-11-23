@@ -87,6 +87,9 @@
   <dt>Modulation</dt>
   <dd></dd>
 
+  <dt>Oscillator</dt>
+  <dd></dd>
+
   <dt>Quantization</dt>
   <dd></dd>
 
@@ -121,7 +124,7 @@
   <dd>Hlasitost, na kterou zvuk necháme poklesnou po dosažení maxima, tj. v čase Attack+Decay. Pokud je Sustain roven maximální hlasitosti, pak výslednou obálku tvoří jen Attack-Release.</dd>
 
   <dt>Synth</dt>
-  <dd></dd>
+  <dd>Tvorba zvuku pomocí syntézy, nejčastěji skládáním a kombinováním oscilátorů a efektů. Protipólem syntézy je Sample.</dd>
 
   <dt>Tap tempo</dt>
   <dd></dd>
