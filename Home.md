@@ -133,6 +133,6 @@
   <dd>Mechanismus aktivace zvuku, kdy je tento přehráván na základě jednorázového vstupního impulsu (např. stisk tlačítka). Opakem je Gate.</dd>
 
   <dt>Velocity</dt>
-  <dd>Síla úderu/úhozu. Ve většině případů odpovídá hlasitosti generovaného zvuku, ale může sloužit jako zdroj modulace pro jiné atributy (filtr, LFO a další).</dd>
+  <dd>Síla úderu/úhozu. Ve většině případů olivňuje hlasitost generovaného zvuku, ale může sloužit jako zdroj modulace pro jiné atributy (filtr, LFO a další).</dd>
 
 </dl>
