@@ -14,7 +14,7 @@
   <dd></dd>
 
   <dt>Arp(eggiator)</dt>
-  <dd></dd>
+  <dd>Koncept hraní jednotlivých částí vícezvuku sériově, přestože jsou aktivovány paralelně. Obdoba <em>vybrnkávání</em> drženého akordu. Pořadí tónů je dáno nastavením arpeggiatoru &ndash; zpravidla vzestupně, sestupně či nahodile.</dd>
 
   <dt>Attack</dt>
   <dd>Čas od aktivace zvuku k dosažení jeho plné hlasitosti. Typicky se udává v milisekundách. Nulový Attack zpravidla není žádoucí, neboť rázový skok nula→plno vytváří nepříjemné lupnutí.</dd>
@@ -23,13 +23,13 @@
   <dd></dd>
 
   <dt>Bar</dt>
-  <dd></dd>
+  <dd>Takt. Zpravidla se uvažuje čtyřčtvrťový, tj. za minutu jich je BPM/4.</dd>
 
   <dt>BPM</dt>
-  <dd></dd>
+  <dd>Beats Per Minute, tj. počet dob za minutu. Většinou se pohybuje v rozpětí od 60 do 180.</dd>
 
   <dt>Choke</dt>
-  <dd></dd>
+  <dd>Ztišení ostatních zvuků v okamžiku aktivace jiného. Nejčastěji se objevuje u bicích.</dd>
 
   <dt>Comp(ressor)</dt>
   <dd>Zvuková komponenta, která snižuje hlasitost signálu, pokud překročí danou mez. Kompresor je řízen <em>kompresním poměrem</em>, který říká, kolikanásobně bude zeslaben zvuk převyšující prahovou hodnotu. Extrémní případ kompresoru je Limiter.
@@ -46,7 +46,7 @@
   <dd></dd>
 
   <dt>Dry/Wet</dt>
-  <dd></dd>
+  <dd>Zvukové efekty (filtry, modulátory, kompresory, ...) na výstupu mixují původní zvuk (nazývaný <em>dry</em>) se zvukem upraveným (nazývaným <em>web</em>). Poměr těchto dvou komponent (v procentech) se označuje jako dry/wet. 100% znamená jen zvuk upravený, 0% znamená zvuk původní (tedy efekt je fakticky deaktivován).</dd>
 
   <dt>EDM</dt>
   <dd>Electronic Dance Music &ndash; instrumentální hudba, charakteristická elektronickou produkcí, důrazem na rytmus, minimálním množství harmonie (akordů) a častým opakováním posloupností jednoho či více taktů.</dd>
