@@ -40,13 +40,13 @@
   <dd>Čas, během kterého klesne zvuk z plné síly (Attack) do dlouhodobé úrovně (Sustain-level). Je smysluplný jen pro zvuky, které mají Sustain-level nižší, než plnou hlasitost.</dd>
 
   <dt>Delay</dt>
-  <dd></dd>
+  <dd>Efekt způsobující ozvěnu, tj. opakované přehrání generovaného zvuku. Může být opakovaná, s klesající hlasitostí, modulovaná a podobně.</dd>
 
   <dt>Drone</dt>
   <dd>Dlouho držený zvuk či souzvuk určený k obohacení výsledné skladby. Může nepřerušeně přetrvávat i několik taktů. Typický bývá tišší, než hlavní melodie.</dd>
 
   <dt>Dry/Wet</dt>
-  <dd>Zvukové efekty (filtry, modulátory, kompresory, ...) na výstupu mixují původní zvuk (nazývaný <em>dry</em>) se zvukem upraveným (nazývaným <em>web</em>). Poměr těchto dvou komponent (v procentech) se označuje jako dry/wet. 100% znamená jen zvuk upravený, 0% znamená zvuk původní (tedy efekt je fakticky deaktivován).</dd>
+  <dd>Zvukové efekty (filtry, modulátory, kompresory, ...) na výstupu mixují původní zvuk (nazývaný <em>dry</em>) se zvukem upraveným (nazývaným <em>wet</em>). Poměr těchto dvou komponent (v procentech) se označuje jako dry/wet. 100% znamená jen zvuk upravený, 0% znamená zvuk původní (tedy efekt je fakticky deaktivován).</dd>
 
   <dt>EDM</dt>
   <dd>Electronic Dance Music &ndash; instrumentální hudba, charakteristická elektronickou produkcí, důrazem na rytmus, minimálním množství harmonie (akordů) a častým opakováním posloupností jednoho či více taktů.</dd>
