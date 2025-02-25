@@ -20,7 +20,7 @@
   <dd>Čas od aktivace zvuku k dosažení jeho plné hlasitosti. Typicky se udává v milisekundách. Nulový Attack zpravidla není žádoucí, neboť rázový skok nula→plno vytváří nepříjemné lupnutí.</dd>
 
   <dt>Automation</dt>
-  <dd>Koncept změny parametrů zvukového systému v čase, kdy krom hudebních dat (události typu *note_on(note, velocity)*) jsou zaznamenenávány také metadata (události typu *změna frekvence LFO*, *rekonfigurace ADSR* a podobně).</dd>
+  <dd>Koncept změny parametrů zvukového systému v čase, kdy krom hudebních dat (události typu <em>note_on(note, velocity)</em>) jsou zaznamenenávány také metadata (události typu <em>změna frekvence LFO</em>, <em>rekonfigurace ADSR</em> a podobně).</dd>
 
   <dt>Bar</dt>
   <dd>Takt. Zpravidla se uvažuje čtyřčtvrťový, tj. za minutu jich je BPM/4.</dd>
