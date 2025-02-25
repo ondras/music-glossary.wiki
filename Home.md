@@ -109,16 +109,16 @@
   <dd></dd>
 
   <dt>Saw</dt>
-  <dd></dd>
+  <dd>Nebo <em>sawtooth</em>. Tvar vlny generované oscilátorem. Jde o periodickou <em>zubatou</em> funkci, která reprezentuje ostřejší barvu zvuku (zejména v porovnání s hladkou sinusoidou).</dd>
 
   <dt>Sequencer</dt>
-  <dd></dd>
+  <dd>Software, jehož úkolem je koordinovat přehrávání jednotlivých zvukových prvků v čase. Jeho hlavním prvkem je časová osa, do které je možné vkládat události související s přehráváním ("teď hraj tón C3"). Sequencer sám většinou nezodpovídá za výsledný zvuk; jeho výstupem jsou formalizované události typu MIDI, CV/Gate a podobně.</dd>
 
   <dt>Sidechaining</dt>
   <dd></dd>
 
   <dt>Sine</dt>
-  <dd></dd>
+  <dd>Nejběžnější tvar vlny generované oscilátorem &ndash; sinusoida.</dd>
 
   <dt>Sustain</dt>
   <dd>Hlasitost, na kterou zvuk necháme poklesnou po dosažení maxima, tj. v čase Attack+Decay. Pokud je Sustain roven maximální hlasitosti, pak výslednou obálku tvoří jen Attack-Release.</dd>
